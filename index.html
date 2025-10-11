@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rachata Saphumuang - Full Stack Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        
+        :root {
+            --primary-color: #007bff;
+            --primary-hover: #0056b3;
+            --background-color: #f8f9fa;
+            --card-background: #ffffff;
+            --text-color: #343a40;
+            --heading-color: #212529;
+            --border-color: #dee2e6;
+            --shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        body {
+            font-family: 'Sarabun', 'Inter', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background-color: var(--background-color);
+            color: var(--text-color);
+        }
+
+        /* Main container for the content */
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 2.5rem;
+            background-color: var(--card-background);
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+        }
+
+        /* Header and Profile Section */
+        .profile-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 6px solid var(--card-background);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin: 0 auto 1rem;
+            display: block;
+        }
+
+        h1 {
+            font-family: 'Inter', sans-serif;
+            font-size: 2.5rem;
+            color: var(--heading-color);
+            font-weight: 700;
+            margin: 0.5rem 0;
+        }
+
+        h2 {
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: #6c757d;
+            margin: 0;
+        }
+
+        /* Content Sections */
+        .content-section {
+            margin-bottom: 2.5rem;
+        }
+
+        h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        
+        h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            color: var(--heading-color);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 1rem;
+            color: var(--text-color);
+            text-align: left;
+        }
+
+        /* Skills List Styling */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .skills-list li {
+            background-color: var(--background-color);
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 5px solid var(--primary-color);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .skills-list li:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .skills-list b {
+            font-weight: 600;
+            color: var(--heading-color);
+        }
+
+        /* Video Iframe Styling */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+            border-radius: 8px;
+            margin: 2rem auto;
+            box-shadow: var(--shadow);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        /* Footer Styling */
+        .site-footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .site-footer h3 {
+            border-bottom: none;
+        }
+
+        .contact-info {
+            font-size: 1rem;
+            color: var(--text-color);
+            margin: 0.5rem 0;
+        }
+
+        .github-link {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.8rem 1.5rem;
+            background-color: var(--primary-color);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+        }
+
+        .github-link:hover {
+            background-color: var(--primary-hover);
+        }
+
+    </style>
+</head>
+<body>
+    <main class="container">
+        <!-- Profile Header Section -->
+        <header class="profile-header">
+            <img src="OIP.jpg" alt="Profile Image of Rachata Saphumuang" class="profile-img"/>
+            <h1>รัชตะ สาภูเมือง</h1>
+            <h2>
+                สาขาวิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์, คณะวิศวกรรมศาสตร์<br>
+                สถาบันการจัดการปัญญาภิวัฒน์
+            </h2>
+        </header>
+        
+        <!-- Section: Why Full Stack -->
+        <section class="content-section">
+            <h3>ทำไมถึงอยากเรียน FullStack Developer</h3>
+            <p>
+                เพราะอยากมีความรู้รอบด้านเกี่ยวกับการพัฒนาเว็บไซต์ และอยากทำงานเป็นนักพัฒนาเว็บไซต์แบบครบวงจร เพื่อที่จะสามารถสร้างและดูแลเว็บไซต์ได้อย่างมีประสิทธิภาพ และสามารถตอบสนองความต้องการของผู้ใช้งานได้อย่างครบถ้วน
+            </p>
+        </section>
+        
+        <!-- Section: Expectations -->
+        <section class="content-section">
+            <h3>ความคาดหวังจากการเรียน</h3>
+            <p>
+                คาดหวังว่าจะได้รับความรู้และทักษะที่จำเป็นในการพัฒนาเว็บไซต์ ทั้งในด้านการออกแบบ การเขียนโค้ด การจัดการฐานข้อมูล และการทดสอบเว็บไซต์ รวมถึงการเรียนรู้เทคโนโลยีและเครื่องมือต่างๆ ที่ใช้ในการพัฒนาเว็บไซต์ เพื่อที่จะสามารถนำความรู้และทักษะเหล่านี้ไปใช้ในการทำงานจริงได้อย่างมีประสิทธิภาพ และสามารถพัฒนาเว็บไซต์ที่มีคุณภาพสูง ตอบสนองความต้องการของผู้ใช้งานได้อย่างครบถ้วน
+            </p>
+        </section>
+
+        <!-- Section: Skills -->
+        <section class="content-section">
+             <h4>ทักษะและความสามารถ</h4>
+             <ul class="skills-list">
+                 <li><b>Programming Languages:</b> Java, C, C++, C#, Python</li>
+                 <li><b>Web Development:</b> HTML, CSS, JavaScript, React</li>
+                 <li><b>Database Management:</b> MySQL, MongoDB</li>
+                 <li><b>Version Control:</b> Git, GitHub</li>
+                 <li><b>Problem-Solving:</b> Strong analytical and problem-solving skills</li>
+                 <li><b>Communication:</b> Effective communication and teamwork abilities</li>
+                 <li><b>Back-End:</b> Node.js</li>
+             </ul>
+        </section>
+        
+        <!-- Section: Video -->
+        <section class="video-container">
+            <iframe 
+                src="https://www.youtube.com/embed/ZxKM3DCV2kE?start=2" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                allowfullscreen>
+            </iframe>
+        </section>
+        
+        <!-- Footer Contact Section -->
+        <footer class="site-footer">
+            <h3>ติดต่อ</h3>
+            <p class="contact-info">รัชตะ สาภูเมือง | +66 80-070-4055</p>
+            <p class="contact-info">rachata.saphumuang@gmail.com</p>
+            <a href="https://github.com/martsai" class="github-link" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        </footer>
+    </main>
+</body>
+</html>
